@@ -35,8 +35,3 @@ Data protection
 
 This is a public repository. It never contains personal data (names, phone numbers, emails of beneficiaries or partners), passwords, API keys or exports from our CRM and forms.
 
-Follow us
-Facebook
-Instagram
-LinkedIn
-YouTube
